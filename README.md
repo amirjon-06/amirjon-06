@@ -1,98 +1,70 @@
-# ⚡ GHOST — The Shinobi of the Galaxy
+# GHOST
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:3b0764&height=180&section=header&text=WELCOME%20TO%20MY%20GALAXY&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20is%20my%20weapon.%20Knowledge%20is%20my%20power.&descAlignY=60&descSize=13" width="100%" />
+**SOFTWARE DEVELOPER · SHINOBI · EXPLORER**
 
-### 「 May the Force be with you 」 
-### 「 忍道 — The Way of the Shinobi 」
+*Forged in the darkness. Driven by curiosity.*
 
-*Somewhere between a galaxy far, far away and the Hidden Leaf Village...*
+`KONOHA` × `A GALAXY FAR, FAR AWAY`
 
 </div>
 
 ---
 
-## 🥷 ABOUT ME
+### 01 / IDENTITY
 
-```yaml
-Name: GHOST
-Role: Aspiring Software Developer
-Mindset: Never stop learning
-Interests:
-  - Software Development
-  - Artificial Intelligence
-  - Robotics
-  - Problem Solving
-  - Technology
-Philosophy: "A shinobi never gives up."
-```
+I'm a developer passionate about technology, programming and building things from scratch.
 
-I am a developer in progress, exploring the world of programming, building projects, solving problems, and constantly improving my skills.
+Currently exploring software development, algorithms, artificial intelligence and robotics.
 
-My journey is inspired by the determination of Naruto Uzumaki and the endless possibilities of the Star Wars universe.
+I believe in continuous learning, creative thinking and never backing down from a challenge.
+
+> "A shinobi never gives up." — Naruto Uzumaki
 
 ---
 
-## ⚔️ TECH ARSENAL
+### 02 / ARSENAL
 
-<div align="center">
+**Languages**
 
-### Programming Languages
+`C++` · `Python` · `JavaScript`
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js" />
+**Technologies**
 
-### Development Tools & Technologies
+`HTML` · `CSS` · `React` · `Node.js`
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode,linux" />
+**Tools**
 
-</div>
-
----
-
-## 🚀 MISSIONS & PROJECTS
-
-> Every project is another step in the journey.
-
-- 🪙 **CURRENCY HOUSE** — A banknote collection and marketplace platform.
-- 🤖 **Robotics Projects** — Exploring robotics, sensors, microcontrollers and Raspberry Pi.
-- 🌐 **Web Development** — Building modern websites and learning full-stack development.
-- 🧠 **Algorithmic Challenges** — Improving logical thinking and problem-solving skills.
+`Git` · `GitHub` · `VS Code` · `Raspberry Pi`
 
 ---
 
-## 📊 GITHUB STATISTICS
+### 03 / CURRENT MISSIONS
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amirjon-06&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=8B5CF6&text_color=FFFFFF&bg_color=00000000" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirjon-06&layout=compact&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=FFFFFF&bg_color=00000000" />
-
-<img src="https://streak-stats.demolab.com?user=amirjon-06&theme=transparent&hide_border=true&ring=8B5CF6&fire=DC2626&currStreakLabel=8B5CF6" width="65%" />
-
-</div>
+| Project | Description |
+|:---|:---|
+| **CURRENCY HOUSE** | Banknote collection and marketplace platform |
+| **ROBOTICS** | Building and programming robots |
+| **WEB DEVELOPMENT** | Exploring frontend and backend development |
 
 ---
 
-## 🌌 MY PHILOSOPHY
+### 04 / TRANSMISSIONS
 
-<div align="center">
-
-*"The Force will be with you, always."*
-
-*"I'm not gonna run away, I never go back on my word!"*
-
-**— GHOST**
-
-</div>
+- 🔭 Currently learning and building new projects.
+- 🤖 Interested in robotics and artificial intelligence.
+- ⚔️ Inspired by Naruto and the Star Wars universe.
+- 🚀 Always looking for new challenges.
 
 ---
 
 <div align="center">
 
-### ⚡ THE GALAXY IS NOT THE LIMIT.
+**THE FORCE IS STRONG WITH THIS ONE.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b0764,50:171717,100:000000&height=100&section=footer" width="100%" />
+*終わりなき旅 — The journey never ends.*
+
+`GHOST // AMIRJON-06`
 
 </div>
